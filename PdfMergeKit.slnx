@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="PdfMergeKit.Core.Tests/PdfMergeKit.Core.Tests.csproj" />
+  <Project Path="PdfMergeKit.Core/PdfMergeKit.Core.csproj" />
+  <Project Path="PdfMergeKit.UI/PdfMergeKit.UI.csproj" />
+</Solution>

@@ -1,0 +1,60 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- ===== DARK: Midnight Workshop ===== -->
+    <SolidColorBrush x:Key="BgDeep" Color="#0a0b0f" />
+    <SolidColorBrush x:Key="BgSurface" Color="#111215" />
+    <SolidColorBrush x:Key="BgElevated" Color="#181a1d" />
+    <SolidColorBrush x:Key="BgSidebar" Color="#0e0f13" />
+    <SolidColorBrush x:Key="BgTitleBar" Color="#0c0d11" />
+    <SolidColorBrush x:Key="BgDropZone" Color="#0e0f13" />
+    <SolidColorBrush x:Key="BgTaskItem" Color="#111215" />
+    <SolidColorBrush x:Key="BgTaskItemBorder" Color="#1a1c20" />
+    <SolidColorBrush x:Key="BorderSubtle" Color="#222428" />
+    <SolidColorBrush x:Key="BorderHeavy" Color="#2e3036" />
+    <SolidColorBrush x:Key="BorderFocus" Color="#5b8c85" />
+    <SolidColorBrush x:Key="TextPrimary" Color="#d4d0c8" />
+    <SolidColorBrush x:Key="TextSecondary" Color="#8a8880" />
+    <SolidColorBrush x:Key="TextMuted" Color="#56544e" />
+    <SolidColorBrush x:Key="TextMuted2" Color="#3c3a36" />
+    <SolidColorBrush x:Key="AccentVerdigris" Color="#5b8c85" />
+    <SolidColorBrush x:Key="AccentVerdigrisHover" Color="#6da09a" />
+    <SolidColorBrush x:Key="AccentVerdigrisDim" Color="#2d4643" />
+    <SolidColorBrush x:Key="AccentRust" Color="#c17a4a" />
+    <SolidColorBrush x:Key="AccentRustHover" Color="#d4905c" />
+    <SolidColorBrush x:Key="AccentRustDim" Color="#5c3a22" />
+    <SolidColorBrush x:Key="DangerRed" Color="#b84c4c" />
+    <SolidColorBrush x:Key="SuccessGreen" Color="#4ec97a" />
+    <SolidColorBrush x:Key="ComboBg" Color="#141517" />
+    <SolidColorBrush x:Key="ComboFg" Color="#d4d0c8" />
+    <SolidColorBrush x:Key="ComboBorder" Color="#2e3036" />
+    <SolidColorBrush x:Key="OutputPathBg" Color="#141517" />
+    <SolidColorBrush x:Key="PrimaryBtnFg" Color="#0a0b0f" />
+    <SolidColorBrush x:Key="PrimaryBtnDisabledBg" Color="#1c1c18" />
+    <SolidColorBrush x:Key="SecondaryBtnHoverBg" Color="#141510" />
+    <SolidColorBrush x:Key="GhostBtnHoverBg" Color="#181a1d" />
+    <SolidColorBrush x:Key="ProgressTrack" Color="#181a1d" />
+    <SolidColorBrush x:Key="RadioUncheckedFg" Color="#8a8880" />
+    <SolidColorBrush x:Key="RadioUncheckedBorder" Color="#2e3036" />
+    <SolidColorBrush x:Key="RadioCheckedFg" Color="#0a0b0f" />
+    <SolidColorBrush x:Key="DropBorderIdle" Color="#222428" />
+    <SolidColorBrush x:Key="DropBorderActive" Color="#5b8c85" />
+    <SolidColorBrush x:Key="DropBgIdle" Color="#0e0f13" />
+    <SolidColorBrush x:Key="DropBgActive" Color="#0c1312" />
+    <SolidColorBrush x:Key="FolderBack" Color="#181a1d" />
+    <SolidColorBrush x:Key="FolderTab" Color="#222428" />
+    <SolidColorBrush x:Key="DiamondMark" Color="#5b8c85" />
+    <SolidColorBrush x:Key="TitleFg" Color="#d4d0c8" />
+    <SolidColorBrush x:Key="TitleBtnFg" Color="#56544e" />
+    <SolidColorBrush x:Key="TitleBtnHoverBg" Color="#303030" />
+    <SolidColorBrush x:Key="HeaderLine" Color="#c17a4a" />
+    <SolidColorBrush x:Key="Divider" Color="#222428" />
+    <SolidColorBrush x:Key="RootBg" Color="#0a0b0f" />
+    <SolidColorBrush x:Key="TaskDot" Color="#c17a4a" />
+    <SolidColorBrush x:Key="RadioHoverFg" Color="#d4d0c8" />
+    <SolidColorBrush x:Key="InkColor1" Color="#c17a4a" />
+    <SolidColorBrush x:Key="InkColor2" Color="#5b8c85" />
+    <SolidColorBrush x:Key="InkColor3" Color="#8a6b4a" />
+    <SolidColorBrush x:Key="InkColor4" Color="#c8c4ba" />
+
+</ResourceDictionary>
